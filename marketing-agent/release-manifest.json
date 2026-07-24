@@ -61,13 +61,13 @@
                   },
                   {
                       "path":  "agents/onboarding-guide.md",
-                      "sha256":  "2d69a858c136ee9ae40945d292a853b7114aaff3392d54c75899331f6484a134",
-                      "size":  13807
+                      "sha256":  "7703afedb3f0dc90eed10c34701bf048edb302deffda8b7404f0dd9f338e6ae5",
+                      "size":  14099
                   },
                   {
                       "path":  "agents/orchestrator.md",
-                      "sha256":  "3483e9f15236e610d249812846b5a3f59ddcf724939c4153ec32f423be8c1e37",
-                      "size":  19541
+                      "sha256":  "db32b6f27f7d68295fde9c53e13d15cc8a7b617c6c489fffa42c49e6c048533d",
+                      "size":  19833
                   },
                   {
                       "path":  "agents/outreach-specialist.md",
@@ -96,8 +96,8 @@
                   },
                   {
                       "path":  "ARCHITECTURE.md",
-                      "sha256":  "78c2daf2b03e5212642a3560694c40a02cbea64ef09b4af9da3bbec6e30a2d85",
-                      "size":  7264
+                      "sha256":  "6650976dffd9cd5e28851e02bed94e1d9fa1113e595b92318b82691807de6e87",
+                      "size":  7568
                   },
                   {
                       "path":  "mcps.json",
@@ -186,8 +186,8 @@
                   },
                   {
                       "path":  "QUICKSTART.md",
-                      "sha256":  "b2aaf17a0849887f15a783662361fb6d5e51502f8452208e680c7eec70c905c8",
-                      "size":  4067
+                      "sha256":  "613f40c9b3c5a4eb55c40eecfd751650fecebd3fb48a7641de61981e91921888",
+                      "size":  4359
                   },
                   {
                       "path":  "scripts/analyze_page.py",
@@ -781,8 +781,8 @@
                   },
                   {
                       "path":  "templates/workspace-bootstrap-AGENTS.md",
-                      "sha256":  "ee6cd08f6a4a42d0ddebcd414bc4432032cb11bdac4a630cdfc2ac08acc3e792",
-                      "size":  2431
+                      "sha256":  "e7e92639577ef51b42c14e1ddf2c02e2f08bdd217e69135f12068cae94b0c91a",
+                      "size":  2723
                   }
               ]
 }

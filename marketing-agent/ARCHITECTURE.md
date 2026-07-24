@@ -1,5 +1,11 @@
 # Marketing Agent Architecture - opencode Release
 
+## Purpose
+
+Marketing Agent'in amaci urunu kodlamak degildir. Herhangi bir urunun (B2B, B2C, fiziksel, dijital)
+pazarlamasinda, henuz urun fikri ortada yokken (0. adim) son teslim adimina kadar marketer'a
+asistanlik yapmaktir. Agent bir pazarlama calisma arkadasidir; yazilim gelistirme araci degildir.
+
 ## Vision
 
 The first product phase is opencode + Google Drive first. A marketer opens a central `Projects`

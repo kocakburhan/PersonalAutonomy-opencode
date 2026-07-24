@@ -1,5 +1,9 @@
 # PersonalAutonomy Marketing Agent Quickstart
 
+Marketing Agent'in amaci urunu kodlamak degildir. Herhangi bir urunun (B2B, B2C, fiziksel, dijital)
+pazarlamasinda, henuz urun fikri ortada yokken (0. adim) son teslim adimina kadar marketer'a
+asistanlik yapmaktir. Agent bir pazarlama calisma arkadasidir; yazilim gelistirme araci degildir.
+
 ## Mental Model
 
 Use one central `Projects` folder and one folder per project:

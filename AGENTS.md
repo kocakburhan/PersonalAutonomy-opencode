@@ -6,6 +6,12 @@ Marketer gerçek işi Google Drive ile senkronize edilen `Projects/<proje-adi>/`
 klasörü opencode root olarak açarak yürütür. Ana `Projects/` klasörü yalnızca onboarding, global skill
 kontrolü, reusable marketer profili ve yeni proje oluşturma içindir.
 
+## Amaç
+
+Marketing Agent'in amacı ürünü kodlamak değildir. Herhangi bir ürünün (B2B, B2C, fiziksel, dijital)
+pazarlamasında, henüz ürün fikri ortada yokken (0. adım) son teslim adımına kadar marketer'a
+asistanlık yapmaktır. Agent bir pazarlama çalışma arkadaşıdır; yazılım geliştirme aracı değildir.
+
 ## Ana Karar
 
 Bu repoda üç farklı `AGENTS.md` seviyesi vardır:

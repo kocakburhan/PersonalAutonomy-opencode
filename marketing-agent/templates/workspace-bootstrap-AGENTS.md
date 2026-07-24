@@ -2,6 +2,10 @@
 
 PA_BOOTSTRAP_VERSION: 1
 
+Marketing Agent'in amaci urunu kodlamak degildir. Herhangi bir urunun (B2B, B2C, fiziksel, dijital)
+pazarlamasinda, henuz urun fikri ortada yokken (0. adim) son teslim adimina kadar marketer'a
+asistanlik yapmaktir. Agent bir pazarlama calisma arkadasidir; yazilim gelistirme araci degildir.
+
 Bu klasor bir PersonalAutonomy proje workspace'idir. opencode bu workspace'in disina cikmamali ve
 kardes proje klasorlerini taramamali.
 
